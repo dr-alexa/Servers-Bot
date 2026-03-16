@@ -12,7 +12,6 @@ from datetime import datetime, timedelta
 import aiosqlite
 from dotenv import load_dotenv
 
-
 DB_NAME = "salon.db"
 
 load_dotenv()
